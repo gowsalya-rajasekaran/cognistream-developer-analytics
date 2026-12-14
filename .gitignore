@@ -1,18 +1,52 @@
+
 # Python
-venv/
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 
-# Environment variables
+# Python environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets
 .env
+.env.*
+.envrc
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
 
 # Node.js
 node_modules/
 frontend/node_modules/
+dist/
 
 # IDE
 .vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # System
 .DS_Store
 Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+tempCodeRunnerFile.py
