@@ -1,0 +1,29 @@
+[
+    {
+        "event_id": 1,
+        "developer": "developer_01",
+        "repository": "cognistream",
+        "event_type": "push",
+        "commit_id": "abc123",
+        "commit_message": "Initialize project structure",
+        "timestamp": "2026-12-16T15:20:09.263556+00:00"
+    },
+    {
+        "event_id": 2,
+        "developer": "developer_01",
+        "repository": "cognistream",
+        "event_type": "commit",
+        "commit_id": "def456",
+        "commit_message": "Add GitHub activity extractor",
+        "timestamp": "2026-12-16T15:20:09.263556+00:00"
+    },
+    {
+        "event_id": 3,
+        "developer": "developer_02",
+        "repository": "sample-project",
+        "event_type": "pull_request",
+        "commit_id": null,
+        "commit_message": "Submit feature implementation",
+        "timestamp": "2026-12-16T15:20:09.263556+00:00"
+    }
+]
