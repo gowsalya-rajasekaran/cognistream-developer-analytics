@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": 1,
+        "developer": "developer_01",
+        "channel": "general",
+        "event_type": "message",
+        "message": "Good morning team!",
+        "timestamp": "2026-12-17T12:36:32.211714+00:00"
+    },
+    {
+        "event_id": 2,
+        "developer": "developer_02",
+        "channel": "development",
+        "event_type": "message",
+        "message": "Working on the new feature.",
+        "timestamp": "2026-12-17T12:36:32.211714+00:00"
+    },
+    {
+        "event_id": 3,
+        "developer": "developer_01",
+        "channel": "alerts",
+        "event_type": "notification",
+        "message": "Build completed successfully.",
+        "timestamp": "2026-12-17T12:36:32.211714+00:00"
+    }
+]
