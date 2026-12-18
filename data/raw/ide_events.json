@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "IDE001",
+        "developer": "developer_01",
+        "activity_type": "file_open",
+        "file_name": "App.jsx",
+        "programming_language": "JavaScript",
+        "timestamp": "2026-12-18T07:37:12.204474+00:00"
+    },
+    {
+        "event_id": "IDE002",
+        "developer": "developer_01",
+        "activity_type": "code_edit",
+        "file_name": "github_extractor.py",
+        "programming_language": "Python",
+        "timestamp": "2026-12-18T07:37:12.204474+00:00"
+    },
+    {
+        "event_id": "IDE003",
+        "developer": "developer_01",
+        "activity_type": "terminal_command",
+        "file_name": "main.py",
+        "programming_language": "Python",
+        "timestamp": "2026-12-18T07:37:12.204474+00:00"
+    }
+]
